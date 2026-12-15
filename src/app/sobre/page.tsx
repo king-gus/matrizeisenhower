@@ -31,6 +31,13 @@ export default function SobrePage() {
         >
           privacidade
         </Link>
+        . Links de produtos da Amazon (quando houver) estão explicados na{" "}
+        <Link
+          href="/afiliados"
+          className="font-medium text-accent underline-offset-2 hover:underline"
+        >
+          política de afiliados
+        </Link>
         .
       </p>
       <p className="mt-8">

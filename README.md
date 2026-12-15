@@ -19,7 +19,12 @@ npm run dev
 
 Produção na Vercel, branch `master`, canônico em `https://www.matrizeisenhower.com.br`.
 
-Não há variáveis de ambiente obrigatórias (tarefas só no `localStorage`).
+Variáveis opcionais:
+
+| Variável | Função |
+|----------|--------|
+| `NEXT_PUBLIC_ADSENSE_CLIENT` | Override do `ca-pub-…` (fallback no código) |
+| `NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG` | Override da tag Associates (fallback `portaldacasa-20`) |
 
 ```bash
 npm ci
@@ -32,8 +37,9 @@ Passos de domínio/DNS: ver notas do projeto (store) em `docs/vercel-deploy.md`.
 
 | Rota | Função |
 |------|--------|
-| `/` | Matriz interativa + guia SEO |
+| `/` | Matriz interativa + guia SEO + leituras (afiliado) |
 | `/sobre` | Entidade do site |
-| `/privacidade` | LGPD / cookies |
+| `/afiliados` | Política de afiliados (Amazon Associates) |
+| `/privacidade` | LGPD / cookies / AdSense / afiliados |
 
 Tarefas ficam no `localStorage` do navegador.
