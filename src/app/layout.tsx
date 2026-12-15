@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
-import { Fraunces, Source_Sans_3 } from "next/font/google";
+import { IBM_Plex_Sans, Space_Grotesk } from "next/font/google";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
-const display = Fraunces({
-  variable: "--font-fraunces",
+const display = Space_Grotesk({
+  variable: "--font-space",
   subsets: ["latin"],
   weight: ["500", "600", "700"],
 });
 
-const body = Source_Sans_3({
-  variable: "--font-source",
+const body = IBM_Plex_Sans({
+  variable: "--font-plex",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });

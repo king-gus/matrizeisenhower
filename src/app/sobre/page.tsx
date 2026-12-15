@@ -29,7 +29,7 @@ export default function SobrePage() {
         Dúvidas ou sugestões: use a página de{" "}
         <Link
           href="/privacidade"
-          className="font-medium text-q2 underline-offset-2 hover:underline"
+          className="font-medium text-accent underline-offset-2 hover:underline"
         >
           privacidade
         </Link>{" "}

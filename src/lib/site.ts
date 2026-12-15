@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Matriz Eisenhower",
-  url: "https://matrizeisenhower.com.br",
+  url: "https://www.matrizeisenhower.com.br",
   locale: "pt_BR",
   description:
     "Matriz de Eisenhower online e gratuita: priorize tarefas em urgente e importante. Guia completo com exemplos e ferramenta interativa.",

@@ -65,29 +65,25 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <section className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6 sm:pt-14">
-        <div className="max-w-3xl" data-enter>
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
+      <section className="mx-auto max-w-5xl px-4 pb-8 pt-7 sm:px-6 sm:pt-10">
+        <div className="max-w-2xl" data-enter>
+          <h1 className="font-display text-3xl font-semibold tracking-tight text-ink sm:text-5xl sm:leading-[1.08]">
             {SITE.name}
-          </p>
-          <h1 className="font-display mt-3 text-4xl font-semibold tracking-tight text-ink sm:text-5xl sm:leading-[1.1]">
-            Matriz de Eisenhower
           </h1>
           <p
-            className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl"
+            className="mt-2 max-w-xl text-base leading-relaxed text-ink-soft sm:mt-3 sm:text-xl"
             data-enter="2"
           >
-            {SITE.tagline} Use a matriz online para separar o urgente do
-            importante — e decidir o que fazer, agendar, delegar ou eliminar.
+            {SITE.tagline}
           </p>
         </div>
 
-        <div className="mt-10" data-enter="3">
+        <div className="mt-6 sm:mt-8" data-enter="3">
           <EisenhowerMatrix />
         </div>
       </section>
 
-      <div className="border-t border-line/70 bg-white/35">
+      <div className="border-t border-line/50 bg-white/25">
         <GuideArticle />
       </div>
     </>
