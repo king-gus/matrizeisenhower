@@ -6,6 +6,15 @@ const APEX_HOST = "matrizeisenhower.com.br";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "m.media-amazon.com",
+        pathname: "/images/P/**",
+      },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
