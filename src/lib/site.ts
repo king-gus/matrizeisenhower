@@ -3,8 +3,8 @@ export const SITE = {
   url: "https://www.matrizeisenhower.com.br",
   locale: "pt_BR",
   description:
-    "Matriz de Eisenhower online e gratuita: priorize tarefas em urgente e importante. Guia completo com exemplos e ferramenta interativa.",
-  tagline: "Priorize o que importa. Corte o que não importa.",
+    "Matriz de Eisenhower online e grátis. Separe o urgente do importante e organize suas tarefas no navegador.",
+  tagline: "Separe o urgente do importante.",
 } as const;
 
 export const QUADRANTS = [
@@ -13,7 +13,7 @@ export const QUADRANTS = [
     title: "Fazer agora",
     short: "Q1",
     subtitle: "Urgente e importante",
-    action: "Execute imediatamente",
+    action: "Faça agora",
     color: "q1",
   },
   {
@@ -21,7 +21,7 @@ export const QUADRANTS = [
     title: "Agendar",
     short: "Q2",
     subtitle: "Importante, não urgente",
-    action: "Bloqueie tempo no calendário",
+    action: "Marque na agenda",
     color: "q2",
   },
   {
@@ -29,7 +29,7 @@ export const QUADRANTS = [
     title: "Delegar",
     short: "Q3",
     subtitle: "Urgente, não importante",
-    action: "Passe adiante ou automatize",
+    action: "Passe pra outra pessoa",
     color: "q3",
   },
   {
@@ -37,7 +37,7 @@ export const QUADRANTS = [
     title: "Eliminar",
     short: "Q4",
     subtitle: "Nem urgente nem importante",
-    action: "Remova ou ignore",
+    action: "Deixe de lado",
     color: "q4",
   },
 ] as const;

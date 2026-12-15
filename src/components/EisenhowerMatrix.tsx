@@ -103,7 +103,7 @@ export function EisenhowerMatrix() {
 
   function clearAll() {
     if (tasks.length === 0) return;
-    if (!window.confirm("Apagar todas as tarefas?")) return;
+    if (!window.confirm("Quer apagar todas as tarefas?")) return;
     setTasks([]);
   }
 
@@ -127,7 +127,7 @@ export function EisenhowerMatrix() {
           id={inputId}
           value={text}
           onChange={(e) => setText(e.target.value)}
-          placeholder="O que precisa ser feito?"
+          placeholder="O que você precisa fazer?"
           maxLength={160}
           autoComplete="off"
           className="min-w-0 flex-1 rounded-xl border border-line bg-white/80 px-4 py-3.5 text-base text-ink outline-none transition-[border-color,background-color] duration-200 placeholder:text-muted/65 focus:border-accent focus:bg-white"
@@ -145,8 +145,7 @@ export function EisenhowerMatrix() {
         <span className="font-medium text-ink">
           {activeMeta.title}
         </span>
-        {" — "}
-        toque num quadrante para mudar.
+        . Clique num quadrante pra mudar.
         {tasks.length > 0 && (
           <>
             {" · "}
@@ -205,7 +204,7 @@ export function EisenhowerMatrix() {
                       onClick={() => selectQuadrant(q.id)}
                       className="w-full cursor-pointer rounded-xl border border-dashed border-line/70 px-3 py-5 text-center text-sm text-muted transition-colors duration-150 hover:border-ink/25 hover:text-ink-soft sm:py-6"
                     >
-                      Vazio — toque para adicionar aqui
+                      Nada aqui ainda. Clique pra adicionar.
                     </button>
                   </li>
                 ) : (

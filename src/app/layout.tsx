@@ -20,7 +20,7 @@ const body = IBM_Plex_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Matriz de Eisenhower online — priorize urgente e importante",
+    default: "Matriz de Eisenhower online — urgente e importante",
     template: `%s · ${SITE.name}`,
   },
   description: SITE.description,

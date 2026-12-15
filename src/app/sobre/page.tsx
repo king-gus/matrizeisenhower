@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Sobre",
   description:
-    "Quem mantém a Matriz Eisenhower online e qual o objetivo desta ferramenta gratuita de priorização.",
+    "O que é o Matriz Eisenhower: uma matriz online, grátis, pra organizar o urgente e o importante.",
   alternates: { canonical: "/sobre" },
 };
 
@@ -16,31 +16,29 @@ export default function SobrePage() {
         Sobre
       </h1>
       <p className="mt-4 leading-relaxed text-ink-soft">
-        O {SITE.name} é uma ferramenta gratuita para aplicar o método de
-        priorização urgente × importante no navegador. O objetivo é simples:
-        explicar o método com clareza e oferecer uma matriz utilizável na hora,
-        sem cadastro.
+        O {SITE.name} é uma matriz de Eisenhower pra usar no navegador, sem
+        criar conta. A gente explica o método e deixa a ferramenta pronta pra
+        você organizar as tarefas na hora.
       </p>
       <p className="mt-4 leading-relaxed text-ink-soft">
-        As tarefas ficam apenas no seu aparelho. Não vendemos listas de
-        contatos e não pedimos login para usar a matriz.
+        O que você digita fica só no seu aparelho. Sem login.
       </p>
       <p className="mt-4 leading-relaxed text-ink-soft">
-        Dúvidas ou sugestões: use a página de{" "}
+        Quer saber o que fazemos com dados do site? Tem tudo na página de{" "}
         <Link
           href="/privacidade"
           className="font-medium text-accent underline-offset-2 hover:underline"
         >
           privacidade
-        </Link>{" "}
-        para entender como tratamos dados do site.
+        </Link>
+        .
       </p>
       <p className="mt-8">
         <Link
           href="/#matriz"
           className="cursor-pointer font-semibold text-ink underline-offset-4 hover:underline"
         >
-          ← Voltar à matriz
+          ← Voltar pra matriz
         </Link>
       </p>
     </div>

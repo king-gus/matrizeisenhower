@@ -33,7 +33,7 @@ const jsonLd = {
           name: "A Matriz de Eisenhower é a mesma coisa que urgente/importante?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Sim. Os nomes variam, mas a lógica dos quatro quadrantes é a mesma.",
+            text: "Sim. O nome muda, a ideia dos quatro quadrantes é a mesma.",
           },
         },
         {
@@ -41,15 +41,15 @@ const jsonLd = {
           name: "Preciso criar conta para usar a matriz online?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Não. As tarefas ficam salvas apenas neste navegador.",
+            text: "Não. As tarefas ficam só neste navegador.",
           },
         },
         {
           "@type": "Question",
-          name: "Com que frequência devo revisar a matriz?",
+          name: "De quanto em quanto tempo reviso a matriz?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Uma vez por dia já funciona; muitos fazem um ritual semanal.",
+            text: "Uma vez por dia já resolve. Tem gente que prefere olhar na segunda de manhã.",
           },
         },
       ],

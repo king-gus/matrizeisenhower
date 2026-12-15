@@ -10,8 +10,8 @@ export function GuideArticle() {
         Como usar a Matriz de Eisenhower
       </h2>
       <p className="mt-4 text-lg leading-relaxed text-ink-soft">
-        Classifique cada tarefa em urgente e importante. O cruzamento cria
-        quatro caminhos: fazer agora, agendar, delegar ou eliminar.
+        Pra cada tarefa, pergunte: é urgente? É importante? A resposta coloca
+        ela em um dos quatro quadrantes — e fica mais fácil decidir o que fazer.
       </p>
 
       <ol className="mt-8 space-y-5">
@@ -25,13 +25,13 @@ export function GuideArticle() {
             </p>
             <p className="mt-1 leading-relaxed text-ink-soft">
               {q.id === "do" &&
-                "Crises e prazos reais. Mantenha este quadrante pequeno."}
+                "Incêndio de verdade: prazo apertado, problema que só você resolve. Tente não deixar esse quadrante lotar."}
               {q.id === "schedule" &&
-                "Planejamento, estudo e o que importa a longo prazo."}
+                "O que importa de verdade, mas pode esperar: estudar, planejar, cuidar da saúde. É aqui que a vida melhora."}
               {q.id === "delegate" &&
-                "Parece urgente, mas outra pessoa pode resolver."}
+                "Apressa, mas não precisa ser você. Peça ajuda, passe adiante ou responda em lote."}
               {q.id === "eliminate" &&
-                "Distrações e trabalho que só ocupa tempo. Corte."}
+                "Só atrapalha: rede social sem motivo, tarefa que não muda nada. Pode cortar."}
             </p>
           </li>
         ))}
@@ -41,10 +41,10 @@ export function GuideArticle() {
         Na prática
       </h3>
       <ol className="mt-4 list-decimal space-y-2 pl-5 leading-relaxed text-ink-soft">
-        <li>Liste o que está na cabeça.</li>
-        <li>Pergunte: é urgente? É importante?</li>
+        <li>Anota tudo o que está na cabeça.</li>
+        <li>Pra cada item: é urgente? É importante?</li>
         <li>
-          Coloque no quadrante certo na{" "}
+          Joga no quadrante certo na{" "}
           <a
             href="#matriz"
             className="font-medium text-accent underline-offset-2 hover:underline"
@@ -53,7 +53,7 @@ export function GuideArticle() {
           </a>
           .
         </li>
-        <li>Revise no início do dia ou da semana.</li>
+        <li>Olha de novo no começo do dia ou da semana.</li>
       </ol>
 
       <h3 className="font-display mt-12 text-2xl font-semibold text-ink">
@@ -61,20 +61,20 @@ export function GuideArticle() {
       </h3>
       <ul className="mt-4 space-y-3 text-ink-soft">
         <li>
-          <span className="font-medium text-ink">Fazer agora —</span> corrigir
-          falha que derrubou o site
+          <span className="font-medium text-ink">Fazer agora —</span> site fora
+          do ar e você precisa corrigir
         </li>
         <li>
-          <span className="font-medium text-ink">Agendar —</span> estudar para a
-          prova daqui a 30 dias
+          <span className="font-medium text-ink">Agendar —</span> estudar pra
+          prova daqui a um mês
         </li>
         <li>
           <span className="font-medium text-ink">Delegar —</span> e-mail que
-          outra pessoa poderia tratar
+          outra pessoa pode responder
         </li>
         <li>
-          <span className="font-medium text-ink">Eliminar —</span> checar redes
-          sem objetivo
+          <span className="font-medium text-ink">Eliminar —</span> abrir o
+          Instagram sem motivo
         </li>
       </ul>
 
@@ -91,7 +91,7 @@ export function GuideArticle() {
             <span className="ml-2 hidden text-muted group-open:inline">−</span>
           </summary>
           <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-            Sim. Os nomes variam, mas a lógica dos quatro quadrantes é a mesma.
+            Sim. O nome muda, a ideia dos quatro quadrantes é a mesma.
           </p>
         </details>
         <details className="group border-b border-line/60 py-3">
@@ -101,17 +101,18 @@ export function GuideArticle() {
             <span className="ml-2 hidden text-muted group-open:inline">−</span>
           </summary>
           <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-            Não. As tarefas ficam salvas só neste navegador.
+            Não. As tarefas ficam só neste navegador.
           </p>
         </details>
         <details className="group border-b border-line/60 py-3">
           <summary className="cursor-pointer list-none font-semibold text-ink marker:content-none [&::-webkit-details-marker]:hidden">
-            Com que frequência revisar?
+            De quanto em quanto tempo revisar?
             <span className="ml-2 text-muted group-open:hidden">+</span>
             <span className="ml-2 hidden text-muted group-open:inline">−</span>
           </summary>
           <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-            Uma vez por dia já funciona. Muitos fazem um ritual semanal.
+            Uma vez por dia já resolve. Tem gente que prefere olhar na segunda
+            de manhã.
           </p>
         </details>
       </div>

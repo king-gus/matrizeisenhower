@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacidade",
   description:
-    "Política de privacidade da Matriz Eisenhower: o que fica no navegador e como tratamos dados de analytics e anúncios.",
+    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Analytics e anúncios, se existirem, são explicados aqui.",
   alternates: { canonical: "/privacidade" },
 };
 
@@ -23,9 +23,9 @@ export default function PrivacidadePage() {
             Tarefas da matriz
           </h2>
           <p className="mt-2">
-            O conteúdo que você digita na matriz é armazenado apenas no{" "}
+            O que você escreve na matriz fica só no{" "}
             <strong className="font-semibold text-ink">localStorage</strong> do
-            seu navegador. Não enviamos essas tarefas para nossos servidores.
+            navegador. A gente não envia essas tarefas pra nenhum servidor.
           </p>
         </section>
 
@@ -34,11 +34,10 @@ export default function PrivacidadePage() {
             Analytics e anúncios
           </h2>
           <p className="mt-2">
-            No futuro, o site pode usar ferramentas de medição de audiência
-            (como Google Analytics) e anúncios (como Google AdSense). Esses
-            serviços podem usar cookies ou identificadores conforme as próprias
-            políticas. Você pode controlar cookies nas configurações do
-            navegador.
+            Mais pra frente o site pode usar medição de visitas (tipo Google
+            Analytics) e anúncios (tipo Google AdSense). Esses serviços podem
+            usar cookies, segundo as regras deles. Dá pra controlar isso nas
+            configurações do navegador.
           </p>
         </section>
 
@@ -47,9 +46,8 @@ export default function PrivacidadePage() {
             Contato
           </h2>
           <p className="mt-2">
-            Para questões de privacidade relacionadas ao {SITE.name}, responda
-            pelo canal indicado quando o domínio estiver em produção com e-mail
-            público.
+            Ainda não temos e-mail público de privacidade pro {SITE.name}.
+            Quando tiver, colocamos aqui.
           </p>
         </section>
       </div>
@@ -59,7 +57,7 @@ export default function PrivacidadePage() {
           href="/"
           className="cursor-pointer font-semibold text-ink underline-offset-4 hover:underline"
         >
-          ← Voltar ao início
+          ← Voltar pro início
         </Link>
       </p>
     </div>
