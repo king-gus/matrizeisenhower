@@ -2,7 +2,7 @@
 
 Matriz de Eisenhower online (urgente × importante) com guia em português.
 
-**Domínio planejado:** [matrizeisenhower.com.br](https://matrizeisenhower.com.br)
+**Domínio:** [www.matrizeisenhower.com.br](https://www.matrizeisenhower.com.br)
 
 ## Stack
 
