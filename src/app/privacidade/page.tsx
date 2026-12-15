@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacidade",
   description:
-    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Analytics e anúncios, se existirem, são explicados aqui.",
+    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Explicamos cookies, AdSense e seus direitos.",
   alternates: { canonical: "/privacidade" },
 };
 
@@ -31,13 +31,49 @@ export default function PrivacidadePage() {
 
         <section>
           <h2 className="font-display text-xl font-semibold text-ink">
-            Analytics e anúncios
+            Anúncios (Google AdSense)
           </h2>
           <p className="mt-2">
-            Mais pra frente o site pode usar medição de visitas (tipo Google
-            Analytics) e anúncios (tipo Google AdSense). Esses serviços podem
-            usar cookies, segundo as regras deles. Dá pra controlar isso nas
-            configurações do navegador.
+            Este site usa o{" "}
+            <strong className="font-semibold text-ink">Google AdSense</strong>{" "}
+            para exibir anúncios. O Google e parceiros podem usar cookies e
+            identificadores (incluindo o cookie DoubleClick / DART na rede de
+            anúncios) pra mostrar anúncios mais relevantes e medir resultados.
+          </p>
+          <p className="mt-2">
+            Você pode desativar anúncios personalizados nas{" "}
+            <a
+              href="https://www.google.com/settings/ads"
+              className="cursor-pointer font-semibold text-ink underline-offset-4 hover:underline"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              configurações de anúncios do Google
+            </a>
+            . Também dá pra controlar cookies nas opções do navegador.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-xl font-semibold text-ink">
+            Analytics
+          </h2>
+          <p className="mt-2">
+            Se no futuro usarmos medição de visitas (tipo Google Analytics),
+            isso também pode envolver cookies, segundo as regras do serviço.
+            Quando isso acontecer de fato, atualizamos esta página.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-xl font-semibold text-ink">
+            Seus direitos (LGPD)
+          </h2>
+          <p className="mt-2">
+            Se você estiver no Brasil, pode pedir acesso, correção ou exclusão
+            de dados pessoais que a gente trate — e se opor a tratamentos em
+            certos casos. As tarefas da matriz ficam só no seu aparelho; o
+            AdSense é operado pelo Google sob as políticas deles.
           </p>
         </section>
 
