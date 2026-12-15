@@ -1,59 +1,105 @@
 import { EisenhowerMatrix } from "@/components/EisenhowerMatrix";
 import { FerramentasSection } from "@/components/FerramentasSection";
 import { GuideArticle } from "@/components/GuideArticle";
-import { SITE } from "@/lib/site";
+import { GUIDE_FAQS, SITE } from "@/lib/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebSite",
+      "@id": `${SITE.url}/#website`,
       name: SITE.name,
       url: SITE.url,
       description: SITE.description,
       inLanguage: "pt-BR",
+      publisher: { "@id": `${SITE.url}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
     },
     {
       "@type": "WebApplication",
+      "@id": `${SITE.url}/#app`,
       name: "Matriz de Eisenhower online",
       url: SITE.url,
       applicationCategory: "ProductivityApplication",
       operatingSystem: "Web",
+      inLanguage: "pt-BR",
+      isAccessibleForFree: true,
       offers: {
         "@type": "Offer",
         price: "0",
         priceCurrency: "BRL",
       },
       description: SITE.description,
+      publisher: { "@id": `${SITE.url}/#organization` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${SITE.url}/#webpage`,
+      url: SITE.url,
+      name: "Matriz de Eisenhower online e grátis",
+      description: SITE.description,
+      isPartOf: { "@id": `${SITE.url}/#website` },
+      about: {
+        "@type": "Thing",
+        name: "Matriz de Eisenhower",
+        alternateName: [
+          "Matriz urgente importante",
+          "Eisenhower Matrix",
+          "Matriz de priorização",
+        ],
+      },
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: `${SITE.url}/opengraph-image`,
+      },
+      inLanguage: "pt-BR",
+    },
+    {
+      "@type": "HowTo",
+      name: "Como usar a Matriz de Eisenhower online",
+      description: SITE.verdict,
+      inLanguage: "pt-BR",
+      totalTime: "PT10M",
+      step: [
+        {
+          "@type": "HowToStep",
+          name: "Anotar as tarefas",
+          text: "Anote tudo o que está na cabeça, sem filtrar ainda.",
+        },
+        {
+          "@type": "HowToStep",
+          name: "Classificar urgente e importante",
+          text: "Para cada item, pergunte: é urgente? É importante?",
+        },
+        {
+          "@type": "HowToStep",
+          name: "Colocar no quadrante",
+          text: "Jogue a tarefa no quadrante certo na matriz online: Fazer agora, Agendar, Delegar ou Eliminar.",
+        },
+        {
+          "@type": "HowToStep",
+          name: "Revisar com frequência",
+          text: "Revise no começo do dia ou da semana e proteja tempo do quadrante Agendar.",
+        },
+      ],
     },
     {
       "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "A Matriz de Eisenhower é a mesma coisa que urgente/importante?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Sim. O nome muda, a ideia dos quatro quadrantes é a mesma.",
-          },
+      "@id": `${SITE.url}/#faq`,
+      mainEntity: GUIDE_FAQS.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
         },
-        {
-          "@type": "Question",
-          name: "Preciso criar conta para usar a matriz online?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Não. As tarefas ficam só neste navegador.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "De quanto em quanto tempo reviso a matriz?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Uma vez por dia já resolve. Tem gente que prefere olhar na segunda de manhã.",
-          },
-        },
-      ],
+      })),
     },
   ],
 };
@@ -77,9 +123,16 @@ export default function HomePage() {
           >
             {SITE.tagline}
           </p>
+          <p
+            className="mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base"
+            data-enter="3"
+          >
+            Matriz de Eisenhower online e grátis pra priorizar tarefas no
+            navegador. Sem criar conta.
+          </p>
         </div>
 
-        <div className="mt-6 sm:mt-8" data-enter="3">
+        <div className="mt-6 sm:mt-8" data-enter="4">
           <EisenhowerMatrix />
         </div>
       </section>

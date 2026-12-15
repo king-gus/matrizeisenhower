@@ -17,7 +17,7 @@ export function FerramentasSection() {
         </h2>
         <p className="mt-4 text-lg leading-relaxed text-ink-soft">
           A ferramenta acima já basta pra priorizar o dia. Se quiser aprofundar
-          o método, estes livros conversam bem com urgente × importante —
+          o método, estes livros conversam bem com urgente × importante:
           indicação editorial, não vitrine.
         </p>
 
