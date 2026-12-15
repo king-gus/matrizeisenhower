@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
+const CANONICAL_HOST = "www.matrizeisenhower.com.br";
+const APEX_HOST = "matrizeisenhower.com.br";
+
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -11,6 +13,17 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  // Defense in depth: apex → www (also configure apex redirect in Vercel Domains).
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: APEX_HOST }],
+        destination: `https://${CANONICAL_HOST}/:path*`,
+        permanent: true,
+      },
+    ];
   },
 };
 

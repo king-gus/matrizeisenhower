@@ -15,6 +15,19 @@ npm install
 npm run dev
 ```
 
+## Deploy (Vercel)
+
+Produção na Vercel, branch `master`, canônico em `https://www.matrizeisenhower.com.br`.
+
+Não há variáveis de ambiente obrigatórias (tarefas só no `localStorage`).
+
+```bash
+npm ci
+npm run build
+```
+
+Passos de domínio/DNS: ver notas do projeto (store) em `docs/vercel-deploy.md`.
+
 ## Rotas MVP
 
 | Rota | Função |
