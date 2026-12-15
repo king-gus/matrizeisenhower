@@ -47,3 +47,8 @@ export function amazonProductUrl(asin: string, tag = AMAZON_ASSOCIATE_TAG): stri
   const params = new URLSearchParams({ tag });
   return `https://${AMAZON_STORE_HOST}/dp/${asin}?${params.toString()}`;
 }
+
+/** Official Amazon product image by ASIN (Associates-safe cover CDN). */
+export function amazonCoverUrl(asin: string): string {
+  return `https://m.media-amazon.com/images/P/${asin}.01.LZZZZZZZ.jpg`;
+}
