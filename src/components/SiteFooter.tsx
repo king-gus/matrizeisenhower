@@ -8,12 +8,18 @@ export function SiteFooter() {
         <p>
           © 2026 {SITE.name}
         </p>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-4">
           <Link
             href="/sobre"
             className="cursor-pointer transition-colors duration-200 hover:text-ink"
           >
             Sobre
+          </Link>
+          <Link
+            href="/afiliados"
+            className="cursor-pointer transition-colors duration-200 hover:text-ink"
+          >
+            Afiliados
           </Link>
           <Link
             href="/privacidade"

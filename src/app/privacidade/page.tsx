@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacidade",
   description:
-    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Explicamos cookies, AdSense e seus direitos.",
+    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Explicamos cookies, AdSense, afiliados Amazon e seus direitos.",
   alternates: { canonical: "/privacidade" },
 };
 
@@ -56,6 +56,25 @@ export default function PrivacidadePage() {
 
         <section>
           <h2 className="font-display text-xl font-semibold text-ink">
+            Links de afiliados (Amazon)
+          </h2>
+          <p className="mt-2">
+            Em algumas páginas há links de produtos da Amazon (programa
+            Associates). Se você clicar e comprar algo elegível, podemos
+            receber comissão. A Amazon pode usar cookies pra atribuir essa
+            compra. Mais detalhes na{" "}
+            <Link
+              href="/afiliados"
+              className="cursor-pointer font-semibold text-ink underline-offset-4 hover:underline"
+            >
+              política de afiliados
+            </Link>
+            .
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-xl font-semibold text-ink">
             Analytics
           </h2>
           <p className="mt-2">
@@ -73,7 +92,8 @@ export default function PrivacidadePage() {
             Se você estiver no Brasil, pode pedir acesso, correção ou exclusão
             de dados pessoais que a gente trate — e se opor a tratamentos em
             certos casos. As tarefas da matriz ficam só no seu aparelho; o
-            AdSense é operado pelo Google sob as políticas deles.
+            AdSense é operado pelo Google e os links de afiliado pela Amazon,
+            cada um sob as políticas deles.
           </p>
         </section>
 

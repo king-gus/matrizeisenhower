@@ -1,4 +1,5 @@
 import { EisenhowerMatrix } from "@/components/EisenhowerMatrix";
+import { FerramentasSection } from "@/components/FerramentasSection";
 import { GuideArticle } from "@/components/GuideArticle";
 import { SITE } from "@/lib/site";
 
@@ -86,6 +87,8 @@ export default function HomePage() {
       <div className="border-t border-line/50 bg-white/25">
         <GuideArticle />
       </div>
+
+      <FerramentasSection />
     </>
   );
 }
