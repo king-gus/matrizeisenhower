@@ -21,7 +21,15 @@ export default function SobrePage() {
         você organizar as tarefas na hora.
       </p>
       <p className="mt-4 leading-relaxed text-ink-soft">
-        O que você digita fica só no seu aparelho. Sem login.
+        O que você digita fica só no seu aparelho. Sem login. O guia completo
+        (urgente × importante, erros comuns e FAQ) fica na{" "}
+        <Link
+          href="/#guia"
+          className="font-medium text-accent underline-offset-2 hover:underline"
+        >
+          home
+        </Link>
+        , numa página só.
       </p>
       <p className="mt-4 leading-relaxed text-ink-soft">
         Quer saber o que fazemos com dados do site? Tem tudo na página de{" "}

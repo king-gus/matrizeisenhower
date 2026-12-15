@@ -22,7 +22,7 @@ const body = IBM_Plex_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Matriz de Eisenhower online — urgente e importante",
+    default: "Matriz de Eisenhower online e grátis: urgente e importante",
     template: `%s · ${SITE.name}`,
   },
   description: SITE.description,
@@ -35,6 +35,8 @@ export const metadata: Metadata = {
     "como usar matriz eisenhower",
     "priorizar tarefas",
     "matriz eisenhower exemplos",
+    "matriz de priorização",
+    "urgente e importante",
   ],
   authors: [{ name: SITE.name, url: SITE.url }],
   creator: SITE.name,
@@ -47,18 +49,19 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     url: SITE.url,
     siteName: SITE.name,
-    title: "Matriz de Eisenhower online",
+    title: "Matriz de Eisenhower online e grátis",
     description: SITE.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Matriz de Eisenhower online",
+    title: "Matriz de Eisenhower online e grátis",
     description: SITE.description,
   },
   robots: {
     index: true,
     follow: true,
   },
+  category: "productivity",
   other: {
     "google-adsense-account": ADSENSE_CLIENT,
   },

@@ -29,7 +29,7 @@ export default function AfiliadosPage() {
               Amazon Associates
             </strong>
             . Quando você clica em um link de produto da Amazon neste site e
-            compra algo elegível, podemos receber uma comissão — sem custo
+            compra algo elegível, podemos receber uma comissão, sem custo
             extra pra você.
           </p>
         </section>

@@ -90,7 +90,7 @@ export default function PrivacidadePage() {
           </h2>
           <p className="mt-2">
             Se você estiver no Brasil, pode pedir acesso, correção ou exclusão
-            de dados pessoais que a gente trate — e se opor a tratamentos em
+            de dados pessoais que a gente trate, e se opor a tratamentos em
             certos casos. As tarefas da matriz ficam só no seu aparelho; o
             AdSense é operado pelo Google e os links de afiliado pela Amazon,
             cada um sob as políticas deles.
