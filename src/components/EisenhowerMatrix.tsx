@@ -48,7 +48,7 @@ export function EisenhowerMatrixFallback() {
         <div className="min-h-[3.25rem] w-full rounded-xl bg-ink/90 sm:w-28" />
       </div>
 
-      <p className="mb-3 text-sm text-muted">Carregando suas tarefas…</p>
+      <p className="mb-3 text-sm text-muted">Um segundo…</p>
 
       <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-3">
         {QUADRANTS.map((q) => (
@@ -75,7 +75,7 @@ export function EisenhowerMatrixFallback() {
 
 export function EisenhowerMatrix() {
   // Render só no browser: lê localStorage no primeiro paint sem mismatch.
-  use(browser("As tarefas da matriz ficam no localStorage deste aparelho."));
+  use(browser("Tarefas da matriz vêm do localStorage do aparelho."));
 
   const inputId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -168,7 +168,7 @@ export function EisenhowerMatrix() {
         <span className="font-medium text-ink">{activeMeta.title}</span>
         . Clique num quadrante pra mudar.
         {" · "}
-        <span>Suas tarefas ficam neste aparelho.</span>
+        <span>Ficam só neste aparelho.</span>
         {tasks.length > 0 && (
           <>
             {" · "}

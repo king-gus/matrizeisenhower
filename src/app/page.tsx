@@ -132,7 +132,7 @@ export default function HomePage() {
             data-enter="3"
           >
             Matriz de Eisenhower online e grátis pra priorizar tarefas no
-            navegador. Suas tarefas ficam neste aparelho — sem criar conta.
+            navegador. Sem criar conta.
           </p>
         </div>
 
