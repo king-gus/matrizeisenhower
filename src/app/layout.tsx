@@ -62,6 +62,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   category: "productivity",
+  verification: {
+    google: "H0jYjefpP9SIxPTesHopAW5u72iQCfMPLz1ryK6QV6Q",
+  },
   other: {
     "google-adsense-account": ADSENSE_CLIENT,
   },
