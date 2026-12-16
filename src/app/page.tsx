@@ -1,4 +1,8 @@
-import { EisenhowerMatrix } from "@/components/EisenhowerMatrix";
+import { Suspense } from "react";
+import {
+  EisenhowerMatrix,
+  EisenhowerMatrixFallback,
+} from "@/components/EisenhowerMatrix";
 import { FerramentasSection } from "@/components/FerramentasSection";
 import { GuideArticle } from "@/components/GuideArticle";
 import { GUIDE_FAQS, SITE } from "@/lib/site";
@@ -133,7 +137,9 @@ export default function HomePage() {
         </div>
 
         <div className="mt-6 sm:mt-8" data-enter="4">
-          <EisenhowerMatrix />
+          <Suspense fallback={<EisenhowerMatrixFallback />}>
+            <EisenhowerMatrix />
+          </Suspense>
         </div>
       </section>
 
