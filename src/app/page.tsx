@@ -1,4 +1,8 @@
-import { EisenhowerMatrix } from "@/components/EisenhowerMatrix";
+import { Suspense } from "react";
+import {
+  EisenhowerMatrix,
+  EisenhowerMatrixFallback,
+} from "@/components/EisenhowerMatrix";
 import { FerramentasSection } from "@/components/FerramentasSection";
 import { GuideArticle } from "@/components/GuideArticle";
 import { GUIDE_FAQS, SITE } from "@/lib/site";
@@ -128,12 +132,14 @@ export default function HomePage() {
             data-enter="3"
           >
             Matriz de Eisenhower online e grátis pra priorizar tarefas no
-            navegador. Sem criar conta.
+            navegador. Suas tarefas ficam neste aparelho — sem criar conta.
           </p>
         </div>
 
         <div className="mt-6 sm:mt-8" data-enter="4">
-          <EisenhowerMatrix />
+          <Suspense fallback={<EisenhowerMatrixFallback />}>
+            <EisenhowerMatrix />
+          </Suspense>
         </div>
       </section>
 

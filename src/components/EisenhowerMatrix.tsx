@@ -2,21 +2,19 @@
 
 import {
   FormEvent,
-  useEffect,
+  use,
   useId,
   useRef,
   useState,
   type CSSProperties,
 } from "react";
+import { browser } from "react-dom";
 import { QUADRANTS, type QuadrantId } from "@/lib/site";
-
-type Task = {
-  id: string;
-  text: string;
-  quadrant: QuadrantId;
-};
-
-const STORAGE_KEY = "matriz-eisenhower-tasks-v1";
+import {
+  loadTasks,
+  saveTasks,
+  type MatrixTask,
+} from "@/lib/task-storage";
 
 const accentByQuadrant: Record<QuadrantId, string> = {
   do: "var(--q1)",
@@ -32,47 +30,72 @@ const softByQuadrant: Record<QuadrantId, string> = {
   eliminate: "bg-q4-soft",
 };
 
-function loadTasks(): Task[] {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw) as Task[];
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter(
-      (t) =>
-        t &&
-        typeof t.id === "string" &&
-        typeof t.text === "string" &&
-        QUADRANTS.some((q) => q.id === t.quadrant),
-    );
-  } catch {
-    return [];
-  }
+/** Shell estático pro Suspense — mesmo layout, sem tarefas (evita salto). */
+export function EisenhowerMatrixFallback() {
+  return (
+    <section
+      id="matriz"
+      className="scroll-mt-6"
+      aria-labelledby="matriz-heading"
+      aria-busy="true"
+    >
+      <h2 id="matriz-heading" className="sr-only">
+        Matriz de Eisenhower
+      </h2>
+
+      <div className="mb-3 flex flex-col gap-2 sm:mb-4 sm:flex-row sm:items-stretch">
+        <div className="min-h-[3.25rem] min-w-0 flex-1 rounded-xl border border-line bg-white/80" />
+        <div className="min-h-[3.25rem] w-full rounded-xl bg-ink/90 sm:w-28" />
+      </div>
+
+      <p className="mb-3 text-sm text-muted">Carregando suas tarefas…</p>
+
+      <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-3">
+        {QUADRANTS.map((q) => (
+          <div
+            key={q.id}
+            className={`flex min-h-40 flex-col rounded-2xl border-2 border-transparent p-3 sm:min-h-44 sm:p-3.5 ${softByQuadrant[q.id]}`}
+          >
+            <p
+              className="text-[11px] font-semibold uppercase tracking-[0.12em]"
+              style={{ color: accentByQuadrant[q.id] }}
+            >
+              {q.short} · {q.subtitle}
+            </p>
+            <h3 className="font-display mt-0.5 text-lg font-semibold tracking-tight text-ink sm:text-xl">
+              {q.title}
+            </h3>
+            <div className="mt-2 flex-1 rounded-xl border border-dashed border-line/50" />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 export function EisenhowerMatrix() {
+  // Render só no browser: lê localStorage no primeiro paint sem mismatch.
+  use(browser("As tarefas da matriz ficam no localStorage deste aparelho."));
+
   const inputId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
-  const [ready, setReady] = useState(false);
-  const [tasks, setTasks] = useState<Task[]>([]);
+  const [tasks, setTasks] = useState<MatrixTask[]>(() => loadTasks());
   const [text, setText] = useState("");
   const [active, setActive] = useState<QuadrantId>("do");
 
-  useEffect(() => {
-    setTasks(loadTasks());
-    setReady(true);
-  }, []);
-
-  useEffect(() => {
-    if (!ready) return;
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
-  }, [tasks, ready]);
+  function updateTasks(updater: (prev: MatrixTask[]) => MatrixTask[]) {
+    setTasks((prev) => {
+      const next = updater(prev);
+      saveTasks(next);
+      return next;
+    });
+  }
 
   function addTask(event?: FormEvent) {
     event?.preventDefault();
     const trimmed = text.trim();
     if (!trimmed) return;
-    setTasks((prev) => [
+    updateTasks((prev) => [
       {
         id: crypto.randomUUID(),
         text: trimmed,
@@ -90,7 +113,7 @@ export function EisenhowerMatrix() {
   }
 
   function moveTask(id: string, next: QuadrantId) {
-    setTasks((prev) =>
+    updateTasks((prev) =>
       prev.map((task) =>
         task.id === id ? { ...task, quadrant: next } : task,
       ),
@@ -98,13 +121,13 @@ export function EisenhowerMatrix() {
   }
 
   function removeTask(id: string) {
-    setTasks((prev) => prev.filter((task) => task.id !== id));
+    updateTasks((prev) => prev.filter((task) => task.id !== id));
   }
 
   function clearAll() {
     if (tasks.length === 0) return;
     if (!window.confirm("Quer apagar todas as tarefas?")) return;
-    setTasks([]);
+    updateTasks(() => []);
   }
 
   const activeMeta = QUADRANTS.find((q) => q.id === active)!;
@@ -142,10 +165,10 @@ export function EisenhowerMatrix() {
 
       <p className="mb-3 text-sm text-muted">
         Vai para{" "}
-        <span className="font-medium text-ink">
-          {activeMeta.title}
-        </span>
+        <span className="font-medium text-ink">{activeMeta.title}</span>
         . Clique num quadrante pra mudar.
+        {" · "}
+        <span>Suas tarefas ficam neste aparelho.</span>
         {tasks.length > 0 && (
           <>
             {" · "}
