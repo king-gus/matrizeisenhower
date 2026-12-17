@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -5,6 +7,7 @@ import {
   amazonCoverUrl,
   amazonProductUrl,
 } from "@/lib/amazon";
+import { trackAmazonClick } from "@/lib/gtm";
 
 export function FerramentasSection() {
   return (
@@ -36,6 +39,15 @@ export function FerramentasSection() {
                   className="group flex gap-4 rounded-xl outline-none transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-accent sm:gap-5"
                   rel="nofollow sponsored noopener noreferrer"
                   target="_blank"
+                  data-amazon-asin={product.asin}
+                  data-amazon-placement="ferramentas"
+                  onClick={() =>
+                    trackAmazonClick({
+                      asin: product.asin,
+                      title: product.title,
+                      placement: "ferramentas",
+                    })
+                  }
                 >
                   <span className="relative h-[7.5rem] w-[5rem] shrink-0 overflow-hidden rounded-md bg-paper-deep ring-1 ring-line/50 transition duration-200 group-hover:-translate-y-0.5 sm:h-[8.75rem] sm:w-[5.75rem]">
                     <Image

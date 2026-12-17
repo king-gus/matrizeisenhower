@@ -9,6 +9,7 @@ import {
   type CSSProperties,
 } from "react";
 import { browser } from "react-dom";
+import { trackMatrixUsedOnce } from "@/lib/gtm";
 import { QUADRANTS, type QuadrantId } from "@/lib/site";
 import {
   loadTasks,
@@ -103,6 +104,7 @@ export function EisenhowerMatrix() {
       },
       ...prev,
     ]);
+    trackMatrixUsedOnce();
     setText("");
     inputRef.current?.focus();
   }
