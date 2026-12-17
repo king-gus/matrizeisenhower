@@ -25,6 +25,7 @@ Variáveis opcionais:
 |----------|--------|
 | `NEXT_PUBLIC_ADSENSE_CLIENT` | Override do `ca-pub-…` (fallback no código) |
 | `NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG` | Override da tag Associates (fallback `portaldacasa-20`) |
+| `NEXT_PUBLIC_GTM_ID` | Override do container GTM (fallback `GTM-KSSDPHN7`) |
 
 ```bash
 npm ci
@@ -40,6 +41,6 @@ Passos de domínio/DNS: ver notas do projeto (store) em `docs/vercel-deploy.md`.
 | `/` | Matriz interativa + guia SEO + leituras (afiliado) |
 | `/sobre` | Entidade do site |
 | `/afiliados` | Política de afiliados (Amazon Associates) |
-| `/privacidade` | LGPD / cookies / AdSense / afiliados |
+| `/privacidade` | LGPD / cookies / AdSense / GTM / afiliados |
 
 Tarefas ficam no `localStorage` do navegador.

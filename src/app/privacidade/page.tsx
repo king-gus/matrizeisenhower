@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacidade",
   description:
-    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Explicamos cookies, AdSense, afiliados Amazon e seus direitos.",
+    "Privacidade no Matriz Eisenhower: suas tarefas ficam no navegador. Explicamos cookies, AdSense, Analytics (GTM), afiliados Amazon e seus direitos.",
   alternates: { canonical: "/privacidade" },
 };
 
@@ -75,12 +75,20 @@ export default function PrivacidadePage() {
 
         <section>
           <h2 className="font-display text-xl font-semibold text-ink">
-            Analytics
+            Analytics (Google Tag Manager)
           </h2>
           <p className="mt-2">
-            Se no futuro usarmos medição de visitas (tipo Google Analytics),
-            isso também pode envolver cookies, segundo as regras do serviço.
-            Quando isso acontecer de fato, atualizamos esta página.
+            Usamos o{" "}
+            <strong className="font-semibold text-ink">
+              Google Tag Manager
+            </strong>{" "}
+            pra entender visitas e origem de tráfego (por exemplo, se o Google
+            Analytics estiver ligado dentro do container). Isso pode usar
+            cookies e identificadores, conforme as regras do Google.
+          </p>
+          <p className="mt-2">
+            Nada disso muda as tarefas da matriz: elas continuam só no seu
+            navegador.
           </p>
         </section>
 
@@ -92,8 +100,8 @@ export default function PrivacidadePage() {
             Se você estiver no Brasil, pode pedir acesso, correção ou exclusão
             de dados pessoais que a gente trate, e se opor a tratamentos em
             certos casos. As tarefas da matriz ficam só no seu aparelho; o
-            AdSense é operado pelo Google e os links de afiliado pela Amazon,
-            cada um sob as políticas deles.
+            AdSense e o Tag Manager são operados pelo Google; os links de
+            afiliado, pela Amazon. Cada um sob as políticas deles.
           </p>
         </section>
 
