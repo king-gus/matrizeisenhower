@@ -1,4 +1,5 @@
 import { AffiliateBookLink } from "@/components/AffiliateBookLink";
+import { GuideEngagement } from "@/components/GuideEngagement";
 import { GUIDE_FAQS, QUADRANTS, SITE } from "@/lib/site";
 
 export function GuideArticle() {
@@ -7,6 +8,7 @@ export function GuideArticle() {
       id="guia"
       className="scroll-mt-6 mx-auto max-w-2xl px-4 py-14 sm:px-6 sm:py-16"
     >
+      <GuideEngagement />
       <h2 className="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
         Como usar a Matriz de Eisenhower
       </h2>

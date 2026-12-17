@@ -27,6 +27,8 @@ Variáveis opcionais:
 | `NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG` | Override da tag Associates (fallback `portaldacasa-20`) |
 | `NEXT_PUBLIC_GTM_ID` | Override do container GTM (fallback `GTM-KSSDPHN7`) |
 
+Eventos `dataLayer` (pra tags no GTM → GA4): `amazon_click` (ASIN + placement `guide` \| `ferramentas`), `guide_engaged` e `matrix_used` (1× por sessão).
+
 ```bash
 npm ci
 npm run build

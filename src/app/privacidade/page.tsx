@@ -75,20 +75,23 @@ export default function PrivacidadePage() {
 
         <section>
           <h2 className="font-display text-xl font-semibold text-ink">
-            Analytics (Google Tag Manager)
+            Analytics (Google Tag Manager / Google Analytics)
           </h2>
           <p className="mt-2">
             Usamos o{" "}
             <strong className="font-semibold text-ink">
               Google Tag Manager
             </strong>{" "}
-            pra entender visitas e origem de tráfego (por exemplo, se o Google
-            Analytics estiver ligado dentro do container). Isso pode usar
-            cookies e identificadores, conforme as regras do Google.
+            (container no site) e, por meio dele, o{" "}
+            <strong className="font-semibold text-ink">Google Analytics</strong>{" "}
+            para medir visitas, origem de tráfego e interações agregadas (por
+            exemplo, cliques em links de afiliados e uso da matriz). Isso pode
+            usar cookies e identificadores, conforme as regras do Google.
           </p>
           <p className="mt-2">
             Nada disso muda as tarefas da matriz: elas continuam só no seu
-            navegador.
+            navegador. Não enviamos o texto das suas tarefas aos serviços de
+            analytics.
           </p>
         </section>
 
@@ -100,8 +103,8 @@ export default function PrivacidadePage() {
             Se você estiver no Brasil, pode pedir acesso, correção ou exclusão
             de dados pessoais que a gente trate, e se opor a tratamentos em
             certos casos. As tarefas da matriz ficam só no seu aparelho; o
-            AdSense e o Tag Manager são operados pelo Google; os links de
-            afiliado, pela Amazon. Cada um sob as políticas deles.
+            AdSense, o Tag Manager e o Analytics são operados pelo Google; os
+            links de afiliado, pela Amazon. Cada um sob as políticas deles.
           </p>
         </section>
 
