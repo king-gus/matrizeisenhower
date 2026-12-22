@@ -120,6 +120,7 @@ export function EisenhowerMatrix() {
         task.id === id ? { ...task, quadrant: next } : task,
       ),
     );
+    trackMatrixUsedOnce();
   }
 
   function removeTask(id: string) {
